@@ -6,3 +6,4 @@ pillow
 requests
 streamlit
 tensorflow-cpu
+gdown

@@ -9,8 +9,9 @@ st.title("🌸 Flower Verification App")
 class_names = ["daisy", "dandelion", "rose", "sunflower", "tulip"]
 
 # Load model
-st.warning("⚠️ Model file not found. Please add model.h5 to repository or cloud storage.")
-st.stop()
+
+url = f"https://drive.google.com/file/d/1E9sadBvEwWfWJ0uHpkJDpj3zMVMNkg08/view?usp=drive_link"
+
 
 #model = tf.keras.models.load_model("model.h5")
 
