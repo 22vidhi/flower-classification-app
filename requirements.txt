@@ -1,0 +1,8 @@
+#tensorflow
+opencv-python
+numpy
+matplotlib
+pillow
+requests
+streamlit
+tensorflow-cpu

@@ -1,0 +1,6 @@
+{
+  // Use the project's venv as the default interpreter ✅
+  "python.defaultInterpreterPath": "${workspaceFolder}\\.venv\\Scripts\\python.exe",
+  // Use PowerShell integrated terminal on Windows
+  "terminal.integrated.defaultProfile.windows": "PowerShell"
+}
